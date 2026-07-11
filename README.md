@@ -1,8 +1,8 @@
-# 🚀 Multi-Domain Machine Learning Portfolio
+### Multi-Domain Machine Learning Portfolio
 
 All three ML projects have been successfully completed, featuring full data pipelines, predictive models, and comprehensive analysis.
 
-## 📋 Quick Summary
+### Quick Summary
 
 | Project | Type | Best Model | Performance |
 |---------|------|-----------|-------------|
@@ -12,30 +12,30 @@ All three ML projects have been successfully completed, featuring full data pipe
 
 ---
 
-## 📂 Repository Structure
+### Repository Structure
 
-### 💻 Source Code
+### Source Code
 *   **ML_Projects_Complete.py:** An executable Python script (~850 lines) containing all three projects in sequence.
 *   Features complete EDA, preprocessing, model training, evaluation, and visualization generation.
 *   **Usage:** Run `python ML_Projects_Complete.py`.
 
-### 📊 Raw Data Files
+###  Raw Data Files
 *   **Property Price Dataset:** 20,640 samples; predicts `median_house_value`.
 *   **Customer Churn Dataset:** 7,043 samples; maps demographic/service data to churn targets.
 *   **Disease Detection Dataset:** 70,000 samples; evaluates health metrics against a binary disease target.
 
-### 📊 Visualizations
+###  Visualizations
 *   Includes 10 publication-quality PNG files.
 *   Covers Exploratory Data Analysis (EDA), confusion matrices, ROC curves, and feature importance rankings for all three domains.
 
-### 📄 Documentation
+###  Documentation
 *   **PROJECT_REPORT.md:** Executive summary, business contexts, model evaluations, and recommendations.
 *   **IMPLEMENTATION_GUIDE.md:** Technical manual for the pipeline, metrics, and troubleshooting.
 *   **REQUIREMENTS.txt:** Full list of Python dependencies.
 
 ---
 
-## 📈 Key Results Summary
+##  Key Results Summary
 
 ### Part A: Property Price Prediction (Regression)
 *   **Best Model:** Multiple Linear Regression explaining 53.62% of variance (R² = 0.5362).
@@ -51,7 +51,7 @@ All three ML projects have been successfully completed, featuring full data pipe
 
 ---
 
-## 🔧 Technical Stack
+##  Technical Stack
 *   **Frameworks:** Python 3.12, scikit-learn 1.3+, pandas 2.0+, numpy 1.24+.
 *   **Visualization:** Matplotlib 3.7+ and Seaborn 0.12+.
 *   **Methodology:** 80/20 stratified train-test splits, cross-validation, and rigorous feature importance analysis.
